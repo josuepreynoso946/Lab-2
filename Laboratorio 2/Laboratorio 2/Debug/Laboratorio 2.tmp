@@ -1,0 +1,38 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega328P"</DEVICE>
+ <WORKING_DIR>C:\Users\josue\OneDrive\Desktop\Micros\Lab 2\Laboratorio 2\Laboratorio 2\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 2\Laboratorio 2\Laboratorio 2\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m328Pdef.inc</FILE>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\M328PDEF.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 2\Laboratorio 2\Laboratorio 2\Debug\Laboratorio 2.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>Laboratorio 2.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>Laboratorio 2.map</FILE>
+  <FILE>Laboratorio 2.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <SETUP><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 2\Laboratorio 2\Laboratorio 2\main.asm</FILE><LINE>30</LINE></SETUP>
+  <ISR_PCINT0><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 2\Laboratorio 2\Laboratorio 2\main.asm</FILE><LINE>79</LINE></ISR_PCINT0>
+  <Table7seg><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 2\Laboratorio 2\Laboratorio 2\main.asm</FILE><LINE>21</LINE></Table7seg>
+  <DISPLAY><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 2\Laboratorio 2\Laboratorio 2\main.asm</FILE><LINE>125</LINE></DISPLAY>
+  <MAIN_LOOP><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 2\Laboratorio 2\Laboratorio 2\main.asm</FILE><LINE>67</LINE></MAIN_LOOP>
+  <DELAY><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 2\Laboratorio 2\Laboratorio 2\main.asm</FILE><LINE>135</LINE></DELAY>
+  <INCREMENTAR><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 2\Laboratorio 2\Laboratorio 2\main.asm</FILE><LINE>99</LINE></INCREMENTAR>
+  <DECREMENTAR><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 2\Laboratorio 2\Laboratorio 2\main.asm</FILE><LINE>106</LINE></DECREMENTAR>
+  <FIN_ISR><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 2\Laboratorio 2\Laboratorio 2\main.asm</FILE><LINE>119</LINE></FIN_ISR>
+  <CLICK><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 2\Laboratorio 2\Laboratorio 2\main.asm</FILE><LINE>112</LINE></CLICK>
+  <LOOPDELAY><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 2\Laboratorio 2\Laboratorio 2\main.asm</FILE><LINE>138</LINE></LOOPDELAY>
+ </LABELS>
+</ASSEMBLER_INFO>
